@@ -213,6 +213,11 @@ clone은 처음으로 복사해 올 때, pull은 이미 로컬에 있는 것에 
 | 퀴즈 목록 | ![퀴즈 목록](docs/screenshots/list.png) |
 | 퀴즈 풀기 | ![퀴즈 풀기](docs/screenshots/play.png) |
 | 점수 확인 | ![점수 확인](docs/screenshots/score.png) |
+| 실습 증빙 | ![실습 증빙](docs/screenshots/log.png) |
+| 브랜치 통합 | ![브랜치 통합](docs/screenshots/branch_merge.png) |
+| 테스트1 | ![테스트1](docs/screenshots/test1.png) |
+| 테스트2 | ![테스트2](docs/screenshots/test2.png) |
+| 테스트3 | ![테스트3](docs/screenshots/test3.png) |
 
 ## 어려웠던 점과 해결
 
